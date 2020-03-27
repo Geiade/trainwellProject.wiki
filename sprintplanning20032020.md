@@ -19,5 +19,5 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 |---|---|
 | Arnau  | Starting application and creating models|   
 | Bilal |  Generating the signup Issue #11|  
-| Raul |   |
-| Pol |  |    
+| Raul | Cancelling a booking Issue #2  |
+| Pol | Creating booking form and its logic Issue #10 |    
