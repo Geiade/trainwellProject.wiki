@@ -17,6 +17,7 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-| XXXXX  | Task Description  |   
-| XXXXX |  Task Description |  
-| XXXXX |  Task Description |  
+| Arnau  | Starting application and creating models|   
+| Bilal |  Generating the signup Issue #11|  
+| Raul |   |
+| Pol |  |    
