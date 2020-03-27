@@ -18,7 +18,7 @@
 | P1  | Creating models  | Arnau |  Use phonenumberfield library |
 | P2 | Creating models  | Arnau |  Planner foreign key in invoice |
 | P3 | Creating models  | Arnau |  Independent model for payment method |
-| P4 | Discussions one-to-one field  | Arnau |  Discussion on how to inherit Django user with one-to-one field |
+| P4 | Discussions one-to-one field  | Bilal |  Discussion on how to inherit Django user with one-to-one field |
 
 ## Actions
 | Type  | Description  | Owner | Deadline |
