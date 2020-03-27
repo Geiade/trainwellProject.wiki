@@ -5,7 +5,7 @@
 | Raul  | Developer  |   
 | Pol |  Developer |  
 | Bilal |  Developer, Scrum Master |
-| Arnau |  Scrum Master |   
+| Arnau |  Developer |   
 
 
 ## Spring Planing Overview
