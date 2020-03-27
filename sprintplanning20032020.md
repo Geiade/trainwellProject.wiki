@@ -2,10 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |
-| Arnau Castells |  Scrum Master |   
+| Raul  | Developer  |   
+| Pol |  Developer |  
+| Bilal |  Developer, Scrum Master |
+| Arnau |  Scrum Master |   
 
 
 ## Spring Planing Overview
