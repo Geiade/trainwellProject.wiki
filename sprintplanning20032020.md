@@ -1,10 +1,11 @@
-# Sprint Planing Title (YY-MM-YYYY)
+# Sprint Planning (20-03-2020)
 
 | Assistant  | Role  |  
 |---|---|
 | XXXXX  | Developer  |   
 | XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
+| XXXXX |  Scrum Master |
+| Arnau Castells |  Scrum Master |   
 
 
 ## Spring Planing Overview
