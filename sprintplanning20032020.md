@@ -9,8 +9,7 @@
 
 
 ## Spring Planing Overview
-
-
+![alt-text](sprint_files/sprint_img_27032020.png)
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
