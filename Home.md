@@ -10,6 +10,8 @@
 
 [Daily Meeting 01/04/2020](./daily01042020)
 
+[Daily Meeting 03/04/2020](./daily03042020)
+
 ## Sprint Review
 
 ## Sprint Retrospective
