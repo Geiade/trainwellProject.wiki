@@ -1,4 +1,4 @@
-# Sprint Planning (20-03-2020)
+# Sprint Planning (23-04-2020)
 
 | Assistant  | Role  |  
 |---|---|
