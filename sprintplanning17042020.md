@@ -1,0 +1,22 @@
+# Sprint Planning (20-03-2020)
+
+| Assistant  | Role  |  
+|---|---|
+| Raul  | Developer  |   
+| Pol |  Developer |  
+| Bilal |  Developer, Scrum Master |
+| Arnau |  Developer |   
+
+
+## Sprint Planing Overview
+![alt-text](sprint_files/sprint_img_24042020.png)
+
+
+Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
+
+| Team Member  | Overall Task Desription  |  
+|---|---|
+| Arnau  | --- |
+| Bilal |  --- |
+| Raul | ---  |
+| Pol | --- |    
