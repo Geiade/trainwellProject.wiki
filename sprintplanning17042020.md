@@ -1,4 +1,4 @@
-# Sprint Planning (24-04-2020)
+# Sprint Planning (17-04-2020)
 
 | Assistant  | Role  |  
 |---|---|
@@ -9,8 +9,8 @@
 
 
 ## Sprint Planing Overview
-![alt-text](sprint_files/sprint_img_27042020.png)
-
+![...](https://github.com/Geiade/trainwellProject/blob/master/sprint_files/sprint_img_20042020-1.png)
+![...](https://github.com/Geiade/trainwellProject/blob/master/sprint_files/sprint_img_20042020-2.png)
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
