@@ -14,9 +14,9 @@
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
-| Team Member  | Overall Task Desription  |  
+| Team Member  | Overall Task Description  |  
 |---|---|
-| Arnau  | --- |
-| Bilal |  --- |
-| Raul | ---  |
-| Pol | --- |    
+| Arnau  | Signup for staff members #46 |
+| Bilal |  Template and logica reserves #44 |
+| Raul | funcio reserves afectades #47  |
+| Pol | crear model incidencia #39 |    
