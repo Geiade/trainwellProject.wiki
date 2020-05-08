@@ -1,9 +1,8 @@
 # Trainingwell App SCRUM Management
 
+# Sprint 1
 ## Sprint Planning
 [Sprint Planning 20/03/2020](./sprintplanning20032020)
-
-[Sprint Planning 17/04/2020](./sprintplanning17042020)
 
 ## Daily Meetings
 [Daily Meeting 25/03/2020](./daily23032020)
@@ -20,6 +19,19 @@
 
 [Daily Meeting 15/04/2020](./daily15042020)
 
+
+
+## Sprint Review
+[Review 17/04/2020](./review17042020)
+
+## Sprint Retrospective
+[Retrospective 17/04/2020](./retrospective17042020)
+
+# Sprint 2
+## Sprint Planning
+[Sprint Planning 17/04/2020](./sprintplanning17042020)
+
+## Daily Meetings
 [Daily Meeting 24/04/2020](./daily24042020)
 
 [Daily Meeting 29/04/2020](./daily29042020)
@@ -28,13 +40,8 @@
 
 [Daily Meeting 06/05/2020](./daily06052020)
 
-
 ## Sprint Review
-[Review 17/04/2020](./review17042020)
-
 [Review 08/05/2020](./review08052020)
 
 ## Sprint Retrospective
-[Retrospective 17/04/2020](./retrospective17042020)
-
 [Retrospective 08/05/2020](./retrospective08052020)
