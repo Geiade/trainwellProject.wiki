@@ -32,8 +32,6 @@
 [Sprint Planning 17/04/2020](./sprintplanning17042020)
 
 ## Daily Meetings
-[Daily Meeting 23/04/2020](./daily23042020)
-
 [Daily Meeting 24/04/2020](./daily24042020)
 
 [Daily Meeting 29/04/2020](./daily29042020)
