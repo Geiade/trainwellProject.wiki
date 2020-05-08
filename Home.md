@@ -32,5 +32,8 @@
 ## Sprint Review
 [Review 17/04/2020](./review17042020)
 
+[Review 08/05/2020](./review08052020)
+
 ## Sprint Retrospective
 [Retrospective 17/04/2020](./retrospective17042020)
+[Retrospective 08/05/2020](./retrospective08052020)
