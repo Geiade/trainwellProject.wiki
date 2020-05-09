@@ -7,6 +7,12 @@
 | Bilal |  Developer, Scrum Master |
 | Arnau |  Developer |   
 
+
+## Sprint Planing Overview
+![...](https://github.com/Geiade/trainwellProject/blob/master/sprint_files/sprint_img_08052020-1.png)
+![...](https://github.com/Geiade/trainwellProject/blob/master/sprint_files/sprint_img_08052020-2.png)
+
+
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
 
 | Team Member  | Overall Task Desription  |  
