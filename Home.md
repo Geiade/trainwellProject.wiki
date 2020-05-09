@@ -49,4 +49,8 @@
 # Sprint 3 
 ## Sprint Planning 
 
+[Sprint Planning 08/05/2020](./sprintplanning08052020)
+
 ## Daily Meetings
+
+[Daily Meeting 09/05/2020](./daily09052020)
