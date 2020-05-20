@@ -58,3 +58,5 @@
 [Daily Meeting 13/05/2020](./daily13052020)
 
 [Daily Meeting 15/05/2020](./daily15052020)
+
+[Daily Meeting 20/05/2020(./daily20052020)
